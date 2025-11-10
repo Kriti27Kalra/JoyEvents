@@ -1,0 +1,29 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 08 Nov 2025 13:04:28 at https://pixner.net/html/evendo/main/index-2.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://pixner.net/html/evendo/main/index-2.html -O1 "D:\joyevents" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:40:05	Error: 	"Not Found" (404) at link https://pixner.net/html/evendo/main/shop-details.html (from https://pixner.net/html/evendo/main/index-2.html)
+13:40:05	Error: 	"Not Found" (404) at link https://pixner.net/html/evendo/main/blog-details.html (from https://pixner.net/html/evendo/main/index-2.html)
+13:40:05	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/css/plugins/fontawesome.min.css (from https://pixner.net/html/evendo/main/assets/css/style.min.css)
+13:40:06	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/event-img-7.webp (from https://pixner.net/html/evendo/main/index-5.html)
+13:40:09	Warning: 	Retry after error -4 (No data (connection closed)) at link https://pixner.net/html/evendo/main/assets/images/schedule-img-8.webp (from https://pixner.net/html/evendo/main/index-6.html)
+13:40:14	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/schedule-img-9.webp (from https://pixner.net/html/evendo/main/index-6.html)
+13:40:14	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/icon/headphone-icon.webp (from https://pixner.net/html/evendo/main/index-10.html)
+13:40:14	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/banner-index-10-2.webp (from https://pixner.net/html/evendo/main/index-10.html)
+13:40:20	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/shape/artists-shape-2.webp (from https://pixner.net/html/evendo/main/index-10.html)
+13:40:23	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/schedule-img-23.webp (from https://pixner.net/html/evendo/main/index-11.html)
+13:40:29	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/schedule-img-24.webp (from https://pixner.net/html/evendo/main/index-11.html)
+13:40:30	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/schedule-img-25.webp (from https://pixner.net/html/evendo/main/index-11.html)
+13:40:37	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/schedule-img-26.webp (from https://pixner.net/html/evendo/main/index-11.html)
+13:40:52	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/shape/expect-shape-1.webp (from https://pixner.net/html/evendo/main/index-11.html)
+13:40:57	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/shape/expect-shape-2.webp (from https://pixner.net/html/evendo/main/index-11.html)
+13:40:57	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/shape/faq-shape-3.webp (from https://pixner.net/html/evendo/main/faqs.html)
+13:41:12	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://pixner.net/html/evendo/main/assets/images/blog-img-27.webp (from https://pixner.net/html/evendo/main/blog.html)
+13:41:12	Error: 	"Not Found" (404) at link https://pixner.net/html/evendo/main/vip.html (from https://pixner.net/html/evendo/main/shop.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 37 minutes 0 seconds : 579 links scanned, 560 files written (51969936 bytes overall) [45495220 bytes received at 20493 bytes/sec], 9586530 bytes transferred using HTTP compression in 64 files, ratio 28%, 3.7 requests per connection
+(3 errors, 15 warnings, 0 messages)
